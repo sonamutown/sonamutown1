@@ -10,10 +10,12 @@
 
   <style>
     :root {
-      --primary: #2f855a;
-      --text: #2d3748;
-      --light-text: #718096;
-      --bg-gradient: linear-gradient(135deg, #d0f0c0, #f6f7f5);
+      --primary: #174b36;
+      --accent: #26734d;
+      --mint: #eaf3ed;
+      --text: #203129;
+      --light-text: #68766e;
+      --bg-gradient: linear-gradient(135deg, #eaf3ed, #fbfaf6);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -62,7 +64,7 @@
       width: 100%;
       transition: 0.3s;
     }
-    .main-btn:hover { background: #276749; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(47, 133, 90, 0.2); }
+    .main-btn:hover { background: var(--accent); transform: translateY(-3px); box-shadow: 0 10px 20px rgba(23, 75, 54, 0.2); }
 
     /* Charter Manifesto Section */
     .charter-container {
@@ -115,7 +117,7 @@
     }
     .popup.show { opacity:1; transform:translate(-50%, -50%) scale(1); }
     .popup a { display: block; padding: 16px; margin-top: 12px; border: 1px solid #edf2f7; border-radius: 14px; color: var(--primary); text-decoration: none; font-weight: 600; transition: 0.2s; }
-    .popup a:hover { background: #f0fff4; border-color: var(--primary); }
+    .popup a:hover { background: var(--mint); border-color: var(--primary); }
     .close-btn { background: #e53e3e; margin-top: 25px; color: white; border: none; padding: 14px; border-radius: 12px; cursor: pointer; width: 100%; font-weight: 600; }
 
     footer { text-align: center; color: var(--light-text); font-size: 14px; padding-bottom: 60px; }
@@ -127,7 +129,7 @@
       padding: 12px 24px; border-radius: 50px; box-shadow: 0 10px 20px rgba(0,0,0,0.15); 
       cursor: pointer; font-size: 15px; z-index: 100; font-weight: 700; transition: 0.3s;
     }
-    .lang-toggle:hover { transform: scale(1.05); background: #276749; }
+    .lang-toggle:hover { transform: scale(1.05); background: var(--accent); }
   </style>
 </head>
 <body>
@@ -138,7 +140,7 @@
     <h1 id="heroTitle">🌲 SonamuTown</h1>
     <p id="heroDesc">A free global community<br/>to learn Korean together.</p>
     <button class="main-btn" onclick="openPopup()" id="mainBtn">Start Learning Korean</button>
-    <div style="margin-top:14px"><a href="https://sonamutown-miniapp.pages.dev" target="_blank" rel="noopener" style="display:inline-block;background:#174b36;color:#fff;text-decoration:none;font-weight:800;padding:14px 26px;border-radius:999px">🌲 Open SonamuTown Mini App · 미니앱 열기</a></div>
+    <a class="main-btn" href="https://sonamutown-miniapp.pages.dev" target="_blank" rel="noopener" style="display:block;margin-top:14px;background:var(--mint);color:var(--primary);text-decoration:none;box-sizing:border-box">🌲 Open SonamuTown Mini App · 미니앱 열기</a>
   </div>
 
   <div class="charter-container">
